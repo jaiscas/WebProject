@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 20px;
+    font-family: Fredoka, system-ui, sans-serif; color: #fff; text-align: center;
+    background: radial-gradient(circle at top, #5b2a86, #1b1035 70%); }
+main { width: min(100%, 380px); }
+h1 { font-size: 3.2rem; margin: 0 0 12px; color: #ffd166; text-shadow: 0 5px 0 #c2416b; }
+button { font: 600 1.15rem Fredoka, system-ui, sans-serif; border: 0; border-radius: 16px; padding: 14px 20px;
+    cursor: pointer; color: #1b1035; background: #ffd166; box-shadow: 0 5px 0 #0006; }
+button:active { transform: translateY(4px); box-shadow: 0 1px 0 #0006; }
+.wide { width: 100%; margin-top: 16px; }
+.count { display: flex; justify-content: center; align-items: center; gap: 28px; font-size: 4rem; font-weight: 700; }
+.count button { width: 60px; height: 60px; padding: 0; font-size: 2rem; }
+.card { height: 280px; border-radius: 28px; display: flex; flex-direction: column; justify-content: center;
+    align-items: center; gap: 8px; padding: 20px; margin: 16px 0; cursor: pointer; width: 100%;
+    background: repeating-linear-gradient(45deg, #ff5d73 0 18px, #f04a66 18px 36px); color: #fff; }
+.card.open { background: #fff; color: #1b1035; animation: flip .35s; }
+.card.spy.open { background: #1b1035; color: #ff5d73; border: 4px solid #ff5d73; }
+.card b { font-size: 2.4rem; }
+.card i { font-size: 4rem; font-style: normal; }
+@keyframes flip { from { transform: rotateY(90deg); } }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (prefers-reduced-motion: reduce) { .card.open { animation: none; } }
+.names { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.names input { min-width: 0; font: inherit; padding: 10px; border: 3px solid; border-radius: 12px; }
+#reveal { margin-top: 24px; background: #ff5d73; }
